@@ -1,0 +1,19 @@
+{
+  "quantidade": 2,
+  "produtos": [
+    {
+      "nome": "Produto de Fixture A",
+      "preco": 10,
+      "descricao": "Primeiro produto simulado",
+      "quantidade": 5,
+      "_id": "fixtureA0000000001"
+    },
+    {
+      "nome": "Produto de Fixture B",
+      "preco": 20,
+      "descricao": "Segundo produto simulado",
+      "quantidade": 7,
+      "_id": "fixtureB0000000002"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+allure-results/
+allure-report/
+allure-history/
+gh-pages/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/

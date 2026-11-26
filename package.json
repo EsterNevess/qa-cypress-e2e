@@ -1,0 +1,15 @@
+{
+  "name": "qa-cypress-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testes E2E e de API com Cypress, relatório Allure e CI",
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('allure-results',{recursive:true,force:true})\"",
+    "test": "npm run clean && cypress run --browser chrome",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "allure-cypress": "3.15.0",
+    "cypress": "16.4.0"
+  }
+}
